@@ -1,4 +1,4 @@
-<h1  style="text-align: center;"> Política de privacidad - GhostChat WA </h1>
+<h1  align= "center"> Política de privacidad - GhostChat WA </h1>
 
 <p align="right"><br>Fecha: 27 de diciembre del 2026</p> <br>
 
