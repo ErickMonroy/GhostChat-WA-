@@ -2,7 +2,7 @@
 
 <p align="right"><br>Fecha: 27 de diciembre del 2026</p> <br>
 
-<div style="text-align: justify;"> 
+<div align="justify"> 
 GhostChat WA es una extensión diseñada para mejorar la privacidad visual
 de los usuarios de WhatsApp Web, permitiendo ocultar los mensajes que
 aparecen en la lista de conversaciones mediante efectos visuales de
