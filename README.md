@@ -1,12 +1,12 @@
 <h1  style="text-align: center;"> Política de privacidad - GhostChat WA </h1>
 
-<div style="text-align: right;">27 de diciembre de 2026</div> <br>
+<p align="right"><br>Fecha: 27 de diciembre del 2026</p> <br>
 
 <div style="text-align: justify;"> 
 GhostChat WA es una extensión diseñada para mejorar la privacidad visual
 de los usuarios de WhatsApp Web, permitiendo ocultar los mensajes que
 aparecen en la lista de conversaciones mediante efectos visuales de
-píxeles en movimiento.La presente Política de Privacidad explica cómo la extensión maneja la
+píxeles en movimiento. La presente Política de Privacidad explica cómo la extensión maneja la
 información de sus usuarios.
 
 ## Recopilación de información
